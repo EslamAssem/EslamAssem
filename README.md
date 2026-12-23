@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Eslam 👋
 
-<!--
-**EslamAssem/EslamAssem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student (class of 2027), focused on **data science and analytics**.
 
-Here are some ideas to get you started:
+## Skills
+- **Languages:** Python, SQL
+- **Tools:** Power BI, DAX, SQL Server, Excel
+- **Learning:** Machine Learning with scikit-learn
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+| Project | What it does | Tools |
+|---|---|---|
+| Late Delivery Prediction | Predicts late e-commerce orders (ROC AUC 0.64 vs 0.53 baseline) | Python, scikit-learn |
+| Logistics Dashboard | Delivery performance on the Northwind sample data | SQL Server, Power BI, DAX |
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/eslam02)
